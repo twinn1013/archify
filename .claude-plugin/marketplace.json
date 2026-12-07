@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "archify",
+  "description": "Archify Skills for Claude Code: validated, explorable HTML diagrams and visual pull request walkthroughs.",
+  "owner": {
+    "name": "twinn1013"
+  },
+  "plugins": [
+    {
+      "name": "archify",
+      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle, ERD, class, tree, timeline and waterfall diagrams as explorable standalone HTML (archify), and explain branch diffs and pull requests with visual walkthroughs (archify-pr).",
+      "author": {
+        "name": "tt-a1i"
+      },
+      "homepage": "https://archify.si",
+      "repository": "https://github.com/twinn1013/archify",
+      "license": "Apache-2.0",
+      "category": "development",
+      "keywords": ["diagram", "architecture", "visualization", "mermaid", "pull-request", "code-review"],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./archify",
+        "./archify-pr"
+      ]
+    }
+  ]
+}
